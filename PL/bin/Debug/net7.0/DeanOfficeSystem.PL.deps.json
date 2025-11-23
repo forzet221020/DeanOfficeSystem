@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "DeanOfficeSystem.PL/1.0.0": {
+        "dependencies": {
+          "DeanOfficeSystem.BLL": "1.0.0",
+          "DeanOfficeSystem.DAL": "1.0.0"
+        },
+        "runtime": {
+          "DeanOfficeSystem.PL.dll": {}
+        }
+      },
+      "DeanOfficeSystem.BLL/1.0.0": {
+        "dependencies": {
+          "DeanOfficeSystem.DAL": "1.0.0"
+        },
+        "runtime": {
+          "DeanOfficeSystem.BLL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DeanOfficeSystem.DAL/1.0.0": {
+        "runtime": {
+          "DeanOfficeSystem.DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DeanOfficeSystem.PL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DeanOfficeSystem.BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DeanOfficeSystem.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

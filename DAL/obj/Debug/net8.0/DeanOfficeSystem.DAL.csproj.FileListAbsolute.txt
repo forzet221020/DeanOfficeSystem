@@ -1,0 +1,11 @@
+C:\nau\DeanOfficeSystem\DAL\bin\Debug\net8.0\DeanOfficeSystem.DAL.deps.json
+C:\nau\DeanOfficeSystem\DAL\bin\Debug\net8.0\DeanOfficeSystem.DAL.dll
+C:\nau\DeanOfficeSystem\DAL\bin\Debug\net8.0\DeanOfficeSystem.DAL.pdb
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\DeanOfficeSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\DeanOfficeSystem.DAL.AssemblyInfoInputs.cache
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\DeanOfficeSystem.DAL.AssemblyInfo.cs
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\DeanOfficeSystem.DAL.csproj.CoreCompileInputs.cache
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\DeanOfficeSystem.DAL.dll
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\refint\DeanOfficeSystem.DAL.dll
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\DeanOfficeSystem.DAL.pdb
+C:\nau\DeanOfficeSystem\DAL\obj\Debug\net8.0\ref\DeanOfficeSystem.DAL.dll
