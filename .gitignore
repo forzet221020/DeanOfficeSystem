@@ -1,0 +1,40 @@
+# .gitignore for a typical .NET project
+
+# Build directories
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+
+# MSBuild
+project.assets.json
+*.log
+
+# Test results
+TestResults/
+*.trx
+
+# Visual Studio Code
+.vscode/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# JetBrains Rider
+*.sln.iml
+
+# Secrets
+secrets.json
